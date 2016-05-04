@@ -1,7 +1,9 @@
 ## Networking:
 
 https://docs.python.org/2/howto/sockets.html
+
 https://docs.python.org/2/library/socket.html
+
 http://www.tutorialspoint.com/python/python_networking.htm
 
 ## Threading:
