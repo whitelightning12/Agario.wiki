@@ -3,14 +3,17 @@
 The goal of Agar.io is to make a multiplayer platform for friends and family to interact. The game is a persistent multiplayer experience that evolves over time depending on the player's choices. It is also a team building exercise to test your ability to work with others.
 
 ### Specifications:
+
 ### Hardware/Platform:
-Windows PC running python 2.7.9
-Keyboard and Mouse
-Local Network connection
+* Windows PC running python 2.7.9
+* Keyboard and Mouse
+* Local Network connection
+
 ### Modules Used:
-Pygame for python 2.7.9
-Authentication/Login/Security:
-Optional password protection
+* Pygame for python 2.7.9
+
+### Authentication/Login/Security:
+* Optional password protection
 
 ### User Interface:
 * Main Menu:
