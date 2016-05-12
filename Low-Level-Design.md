@@ -16,7 +16,7 @@
 / = separating two different items in categories   
 , = separating two different values in items   
 \ = represents a tuple within an item (Example: Colour)   
-: = represents two different masses of the same player    
+: = separates two different blobs of the same player    
 
 ###Server
 
