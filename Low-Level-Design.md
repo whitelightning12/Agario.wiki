@@ -1,11 +1,12 @@
-### Client Classes
+##Classes
+### Client
 
 * Blob
 * Player (Inherits Blob) 
 * Receiving (Ran in separate thread) 
 * Send (Ran in separate thread) 
 
-### Server Classes
+### Server
 
 * Receiving (Ran in separate thread) 
 * Send (Ran in separate thread)
