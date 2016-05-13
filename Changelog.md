@@ -16,10 +16,10 @@ All updates to each of the branches will be mentioned in this document
 ----
 ### **5/13/2016**
 ### Local Networking
-* 
+* began work on client encoder and decoder programs for data transfer
 
 ### Game Client
-* 
+* fixed bugs to do with shooting out food blobs, now works perfectly
 
 ----
 ### **5/14/2016**
