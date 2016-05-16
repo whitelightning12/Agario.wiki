@@ -22,7 +22,6 @@
 
 ---
 ###Server
-
 (food1properties/food2properties|p1blob1properties:p1blob2properties;p1colour/p2properties;p2colour)   
 
 (food1x,food1y,food1type/food2x,food2y,food2type|p1x(blob1),p1y(blob1),p1mass(blob1):p1x(blob2),p1y(blob2),p1mass(blob2);p1colour/p2x,p2y,p2mass;p2colour)   
@@ -33,9 +32,6 @@ Example:
 
 ---
 ###Client
-
-(eaten food coords(cord_x,cord_y,mass(1 or 0))|player properties(cord_x,cord_y,mass);player clr(red,green,blue)|)   
-
 (eatenfood1properties/eatenfood2properties|selfblob1properties:selfblob2properties;selfcolour)   
 
 (food1x,food1y,food1type/food2x,food2y,food2type|x(blob1),y(blob1),mass(blob1):x(blob2),y(blob2),mass(blob2);selfcolour)   
