@@ -27,7 +27,10 @@
 (food1x,food1y,food1type/food2x,food2y,food2type|p1x(blob1),p1y(blob1),p1mass(blob1):p1x(blob2),p1y(blob2),p1mass(blob2);p1colour/p2x,p2y,p2mass;p2colour)   
 
 Example:   
-("x,y,m/x,y,m|x,y,m:x,y,m;r,g,b/x,y,m;r,g,b")   
+encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b/x,y,m;r,g,b"   
+decoded: [[x,y,m],[x,y,m]] and [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b)]]
+
+
 ("200,400,0/100,350,1|300,245,50:250,245,40;255,255,255/600,150,200;255,255,255")   
 
 ---
@@ -38,12 +41,6 @@ Example:
 
 Example:   
 encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b"   
-decoded: [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b)]]
+decoded: [[x,y,m],[x,y,m]] and [[x,y,m],[x,y,m],(r,g,b)]
+
 ---
-###Data Structure
-
-Food properties = 2d nested list
-
-Client
-encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b"
-decoded: [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b)]]
