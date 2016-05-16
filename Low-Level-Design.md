@@ -11,6 +11,7 @@
 * Receiving (Ran in separate thread) 
 * Send (Ran in separate thread)
 
+##Data Structure
 ###Legend
 
 | = separating two different categories or showing the beginning of a category     
@@ -33,12 +34,18 @@ Example:
 ---
 ###Client
 
-(eaten food coords(cord_x,cord_y,mass(1 or 0))|player properties(cord_x,cord_y,mass)|player clr(red,green,blue)|)
- 
+(eaten food coords(cord_x,cord_y,mass(1 or 0))|player properties(cord_x,cord_y,mass);player clr(red,green,blue)|)   
+
+(eatenfood1properties/eatenfood2properties|selfblob1properties:selfblob2properties;selfcolour)   
+
+(food1x,food1y,food1type/food2x,food2y,food2type|x(blob1),y(blob1),mass(blob1):x(blob2),y(blob2),mass(blob2);selfcolour)   
+
 Example:   
 ("x,y,m(0 or 1)/x,y,m(0 or 1)|x,y,m:x,y,m;r,g,b")   
 ("200,400,0/100,350,1|300,245,50:600,150,200;255,255,255")   
 
+encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b"
+decoded: [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b)]]
 ---
 ###Data Structure
 
