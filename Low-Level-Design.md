@@ -48,3 +48,7 @@ Example:
 Food properties = 2d nested list
 encoded: 
 decoded: 
+
+
+[[x,y,m],[x,y,m]]
+[[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b)]]
