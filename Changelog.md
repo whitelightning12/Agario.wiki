@@ -1,3 +1,22 @@
+
+---
+### **5//2016**
+### Local Networking
+* 
+
+### Game Client
+* 
+
+---
+
+
+
+
+
+
+
+
+
 ## **Agario Changelog**
 All updates to each of the branches will be mentioned in this document
 
@@ -28,7 +47,7 @@ All updates to each of the branches will be mentioned in this document
 * updated low level design wiki to accommodate changes
 
 ### Game Client
-* 
+* began work on players splitting when the spacebar is pressed
 
 ----
 ### **5/17/2016**
