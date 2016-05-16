@@ -37,10 +37,7 @@ Example:
 (food1x,food1y,food1type/food2x,food2y,food2type|x(blob1),y(blob1),mass(blob1):x(blob2),y(blob2),mass(blob2);selfcolour)   
 
 Example:   
-("x,y,m(0 or 1)/x,y,m(0 or 1)|x,y,m:x,y,m;r,g,b")   
-("200,400,0/100,350,1|300,245,50:600,150,200;255,255,255")   
-
-encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b"
+encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b"   
 decoded: [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b)]]
 ---
 ###Data Structure
