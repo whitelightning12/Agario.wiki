@@ -22,25 +22,10 @@ All updates to each of the branches will be mentioned in this document
 * fixed bugs to do with shooting out food blobs, now works perfectly
 
 ----
-### **5/14/2016**
-### Local Networking
-* 
-
-### Game Client
-* 
-
-----
-### **5/15/2016**
-### Local Networking
-* 
-
-### Game Client
-* 
-
-----
 ### **5/16/2016**
 ### Local Networking
-* 
+* continued work on encoder & decoder programs 
+* updated low level design wiki to accommodate changes
 
 ### Game Client
 * 
