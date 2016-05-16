@@ -31,8 +31,8 @@
 |   food1    |    food2    |p1 prop. (blob1)|p1 prop. (blob2)|    p2 prop.   |   
 
 Example:   
-("x,y,m(0 or 1)/x,y,m(0 or 1)|x,y,m:x,y,m\r,g,b/x,y,m\r,g,b")
-("200,400,0/100,350,1|300,245,50:250,245,40\255,255,255/600,150,200\255,255,255")
+("x,y,m(0 or 1)/x,y,m(0 or 1)|x,y,m:x,y,m;r,g,b/x,y,m;r,g,b")
+("200,400,0/100,350,1|300,245,50:250,245,40;255,255,255/600,150,200;255,255,255")
  
 ###Client
 
@@ -46,8 +46,8 @@ Example:
 ###Game Data Structure
 
 Food properties = 2d nested list
-encoded: 
-decoded: 
+encoded: "x,y,m/x,y,m|x,y,m:x,y,m|r,g,b"
+decoded: [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b)]]
 
 
 [[x,y,m],[x,y,m]]
