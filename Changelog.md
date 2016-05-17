@@ -1,22 +1,3 @@
-
----
-### **5//2016**
-### Local Networking
-* 
-
-### Game Client
-* 
-
----
-
-
-
-
-
-
-
-
-
 ## **Agario Changelog**
 All updates to each of the branches will be mentioned in this document
 
@@ -24,13 +5,10 @@ All updates to each of the branches will be mentioned in this document
 ----
 ### **5/12/2016**
 ### Local Networking
-* 
+* created format for data transfer between server and clients, see more on the low level design wiki page
 
 ### Game Client
 * modified player speed in relation to mouse movement (ie. distance of mouse from center of mass)
-
-### Other
-* created format for data transfer between server and clients, see more on the low level design page
 
 ----
 ### **5/13/2016**
@@ -43,7 +21,7 @@ All updates to each of the branches will be mentioned in this document
 ----
 ### **5/16/2016**
 ### Local Networking
-* continued work on encoder & decoder programs 
+* continued work on encoder & decoder programs
 * updated low level design wiki to accommodate changes
 
 ### Game Client
@@ -51,6 +29,32 @@ All updates to each of the branches will be mentioned in this document
 
 ----
 ### **5/17/2016**
+### Local Networking
+* continued work on encoder & decoder programs
+* updated low level design wiki to accommodate changes
+
+### Game Client
+* 
+
+
+
+
+
+
+
+
+
+
+
+
+---
+---
+---
+---
+---
+---
+
+### **5//2016**
 ### Local Networking
 * 
 
