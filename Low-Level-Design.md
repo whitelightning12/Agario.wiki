@@ -17,14 +17,14 @@
 | = separating two different categories or showing the beginning of a category     
 / = separating two different items in categories   
 , = separating two different values in items   
-; = represents a tuple within an item (Example: Colour)   
+; = separates properties of a player that are constant no matter how many blobs(colour, name)  
 : = separates two different blobs of the same player    
 
 ---
 ###Server
-(food1properties/food2properties|p1blob1properties:p1blob2properties;p1colour/p2properties;p2colour)   
+(food1properties/food2properties|p1blob1properties:p1blob2properties;p1colour;p1name/p2properties;p2colour;p2name)   
 
-(food1x,food1y,food1type/food2x,food2y,food2type|p1x(blob1),p1y(blob1),p1mass(blob1):p1x(blob2),p1y(blob2),p1mass(blob2);p1colour/p2x,p2y,p2mass;p2colour)   
+(food1x,food1y,food1type/food2x,food2y,food2type|p1x(blob1),p1y(blob1),p1mass(blob1):p1x(blob2),p1y(blob2),p1mass(blob2);p1colour;p1name/p2x,p2y,p2mass;p2colour;p2name)   
 
 Format example:   
 encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b/x,y,m;r,g,b"   
@@ -32,9 +32,9 @@ decoded: [[x,y,m],[x,y,m]] and [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,
 
 ---
 ###Client
-(eatenfood1properties/eatenfood2properties|selfblob1properties:selfblob2properties;selfcolour)   
+(eatenfood1properties/eatenfood2properties|selfblob1properties:selfblob2properties;selfcolour;name)   
 
-(food1x,food1y,food1type/food2x,food2y,food2type|x(blob1),y(blob1),mass(blob1):x(blob2),y(blob2),mass(blob2);selfcolour)   
+(food1x,food1y,food1type/food2x,food2y,food2type|x(blob1),y(blob1),mass(blob1):x(blob2),y(blob2),mass(blob2);selfcolour;name)   
 
 Format example:   
 encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b"   
