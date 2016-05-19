@@ -1,5 +1,5 @@
 ## **Agario Changelog**
-All updates to each of the branches will be mentioned in this document
+All significant updates to each of the branches will be mentioned in this document
 
 ---
 ---
