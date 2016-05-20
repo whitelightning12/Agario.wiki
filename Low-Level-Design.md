@@ -46,8 +46,8 @@ decoded: [[x,y,m],[x,y,m]] and [[x,y,m],[x,y,m],(r,g,b),'name']
 
 * Server creates list of all food blobs on map
 * Server starts listening on port
-* server starts sending out all food blobs data (does not have any player info at this point)
-* When queue has item in it server reads it
+* Server starts sending out all food blobs data (does not have any player info at this point)
+* Server continuously reads queue as long as it is not empty
 * if player IP sent with message is not in player info list it adds the player to the list
 * if player IP sent with message is in player info it will update its information in the master list]
 
