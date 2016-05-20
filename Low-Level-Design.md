@@ -41,3 +41,12 @@ encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b;'name'"
 decoded: [[x,y,m],[x,y,m]] and [[x,y,m],[x,y,m],(r,g,b),'name']
 
 ---
+
+###Server Logic
+
+* Server creates list of all food blobs on map
+* Server starts listening on port
+* server starts sending out all food blobs data (does not have any player info at this point)
+* When queue has item in it server reads it
+* if player IP sent with message is not in player info list it adds the player to the list
+* if player IP sent with message is in player info it will update its information 
