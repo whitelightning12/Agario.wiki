@@ -49,4 +49,4 @@ decoded: [[x,y,m],[x,y,m]] and [[x,y,m],[x,y,m],(r,g,b),'name']
 * server starts sending out all food blobs data (does not have any player info at this point)
 * When queue has item in it server reads it
 * if player IP sent with message is not in player info list it adds the player to the list
-* if player IP sent with message is in player info it will update its information 
+* if player IP sent with message is in player info it will update its information in the master list
