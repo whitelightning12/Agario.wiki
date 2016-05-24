@@ -27,8 +27,8 @@
 (food1x,food1y,food1type/food2x,food2y,food2type|p1x(blob1),p1y(blob1),p1mass(blob1):p1x(blob2),p1y(blob2),p1mass(blob2);p1colour;p1name/p2x,p2y,p2mass;p2colour;p2name)   
 
 Format example:   
-encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b/x,y,m;r,g,b;'name'"   
-decoded: [[x,y,m],[x,y,m]] and [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b),'name']] 
+encoded: "x,y,t/x,y,t|x,y,m:x,y,m;r,g,b/x,y,m;r,g,b;'name'"   
+decoded: [[x,y,t],[x,y,t]] and [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,b),'name']] 
 
 ---
 ###Client
@@ -37,8 +37,8 @@ decoded: [[x,y,m],[x,y,m]] and [[[x,y,m],[x,y,m],(r,g,b)],[[x,y,m],[x,y,m],(r,g,
 (food1x,food1y,food1type/food2x,food2y,food2type|x(blob1),y(blob1),mass(blob1):x(blob2),y(blob2),mass(blob2);selfcolour;name)   
 
 Format example:   
-encoded: "x,y,m/x,y,m|x,y,m:x,y,m;r,g,b;'name'"   
-decoded: [[x,y,m],[x,y,m]] and [[x,y,m],[x,y,m],(r,g,b),'name']
+encoded: "x,y,t/x,y,t|x,y,m:x,y,m;r,g,b;'name'"   
+decoded: [[x,y,t],[x,y,t]] and [[x,y,m],[x,y,m],(r,g,b),'name']
 
 ---
 
