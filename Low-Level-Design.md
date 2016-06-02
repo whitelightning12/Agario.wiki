@@ -65,4 +65,7 @@ decoded: [[x,y,t],[x,y,t]] and [[x,y,m],[x,y,m],(r,g,b),'name']
 
 ##Coordinate system  
 
-The current plan is to divide the play window into segments (for example, 250 pixels per quadrant) and instead of sending the entire list of food to all clients, we will send only the smaller lists of food from the quadrants surrounding the player. This should be a more efficient system and will reduce the amount of resources used by eliminating food from being displayed outside of the players field of view.
+The current plan is to divide the play window into square segments (500x500 pixels per quadrant) and instead of sending the entire list of food to all clients, we will send only the smaller lists of food from the quadrants surrounding the player. This should be a more efficient system and will reduce the amount of resources used by eliminating food from being displayed outside of the players field of view.
+
+
+![](https://cdn.meme.am/instances/500x/37412734.jpg)
