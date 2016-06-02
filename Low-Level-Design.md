@@ -67,5 +67,8 @@ decoded: [[x,y,t],[x,y,t]] and [[x,y,m],[x,y,m],(r,g,b),'name']
 
 The current plan is to divide the play window into square segments (500x500 pixels per quadrant) and instead of sending the entire list of food to all clients, we will send only the smaller lists of food from the quadrants surrounding the player. This should be a more efficient system and will reduce the amount of resources used by eliminating food from being displayed outside of the players field of view.
 
+![](https://lh5.googleusercontent.com/-5gogrwirH10/V1BCQ-4A6NI/AAAAAAAAAEI/YxH3ODpEFqcAWrZK1PGSSpejJdH5dyYJQCL0B/w420-h465-no/6x6grid.png) 
 
-![](https://cdn.meme.am/instances/500x/37412734.jpg)![](https://lh5.googleusercontent.com/-5gogrwirH10/V1BCQ-4A6NI/AAAAAAAAAEI/YxH3ODpEFqcAWrZK1PGSSpejJdH5dyYJQCL0B/w420-h465-no/6x6grid.png)
+![](http://poster.keepcalmandposters.com/3138988.jpg) 
+
+![](https://cdn.meme.am/instances/500x/37412734.jpg)
