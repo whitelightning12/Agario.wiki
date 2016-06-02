@@ -56,3 +56,13 @@ decoded: [[x,y,t],[x,y,t]] and [[x,y,m],[x,y,m],(r,g,b),'name']
 * Client creates player object
 * Client starts to send its information to the server
 * Client starts to receive information on other players and draws itself and other players that are on its screen  
+
+
+---
+---
+---
+---
+
+#Coordinate system  
+
+The current plan is to divide the play window into segments (for example, 250 pixels per quadrant) and instead of sending the entire list of food to all clients, we will send only the smaller lists of food from the quadrants surrounding the player. This should be a more efficient system and will reduce the amount of resources used by stopping food from being displayed outside of the clients field of view
