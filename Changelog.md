@@ -36,9 +36,21 @@ All significant updates to each of the branches will be mentioned in this docume
 ### Game Client
 * 
 
+---
+### **6/1/2016**
+### Local Networking
+* remade the server & client programs to send only basic info(coords) and display multiple players at a time because we confused ourselves with our other programs
 
+### Game Client
+* 
 
+---
+### **6/6/2016**
+### Local Networking
+* Worked on documentation
 
+### Game Client
+* Worked on documentation
 
 ---
 ---
@@ -48,7 +60,7 @@ All significant updates to each of the branches will be mentioned in this docume
 
 
 ---
-### **5//2016**
+### **6//2016**
 ### Local Networking
 * 
 
