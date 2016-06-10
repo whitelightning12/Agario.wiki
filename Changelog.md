@@ -52,6 +52,16 @@ All significant updates to each of the branches will be mentioned in this docume
 ### Game Client
 * Worked on documentation
 
+
+---
+### **6/10/2016**
+### Local Networking
+* continued work on quadrants/only sending necessary food data depending on the player's location
+
+### Game Client
+* continued work on interaction between players and viruses
+
+
 ---
 ---
 ---
