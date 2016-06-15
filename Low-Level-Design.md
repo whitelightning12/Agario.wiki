@@ -70,5 +70,3 @@ The current plan is to divide the play window into square segments (500x500 pixe
 ![](https://lh5.googleusercontent.com/-5gogrwirH10/V1BCQ-4A6NI/AAAAAAAAAEI/YxH3ODpEFqcAWrZK1PGSSpejJdH5dyYJQCL0B/w420-h465-no/6x6grid.png) 
 
 ![](http://poster.keepcalmandposters.com/3138988.jpg) 
-
-![](https://cdn.meme.am/instances/500x/37412734.jpg)
