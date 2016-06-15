@@ -69,7 +69,7 @@ All significant updates to each of the branches will be mentioned in this docume
 
 ---
 ### **6/14/2016**
-* server's power supply blew up
+* server computer's power supply blew up
 * class time was spent swapping hard drive to second computer to remove needed files
 
 ---
