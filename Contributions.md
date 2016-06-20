@@ -1,27 +1,65 @@
-###Eric
--Documentation assistant
--helped Alex with Networking
--encoder/decoder
+##Eric
+
+###Development Branch  
+*   
+
+###Game Client  
+* Various documentation  
+
+###Local Networking
+* "Decoder and Encoder.py" - co author  
+
+
+
+##Alex
+
+###Development Branch  
+*   
+
+###Game Client  
+*   
+
+###Local Networking
+* "Decoder and Encoder.py" - co author  
 
 
 
 
-###Alex
+##James  
+
+###Development Branch  
+*   
+
+###Game Client  
+*   
+
+###Local Networking
+* "Decoder and Encoder.py" - co author  
+
+
+
+##Steven
+
+###Development Branch  
+*   
+
+###Game Client  
+*   
+
+###Local Networking
+*   
 
 
 
 
-###James
+##Sagnik
 
+###Development Branch  
+*   
 
+###Game Client  
+*   
 
+###Local Networking
+*   
 
-
-
-###Steven
-
-
-
-
-
-###Sagnik
