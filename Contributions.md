@@ -39,7 +39,7 @@
 * "server_socket.py" & "client_socket.py" - co author
 
 ###Game Client
-* Various documentation & docstrings
+* Various documentation (docstrings)
 
 ---
 ---
